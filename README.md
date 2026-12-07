@@ -1,29 +1,29 @@
-# World bank hackathon-
-![Image](https://github.com/vishalgwu/world-bank-hackathon-/blob/main/Team_image.jpg)
-## Peport 
-## Title: Analyzing the Relationship Between Productivity Growth, Employment, and Wages
+# Productivity, Employment and Wages
 
-## Introduction:
-This report examines the relationship between productivity growth, employment, and wages using the dataset "Firm Level TFP Estimates and Factor Ratios\_November\_11\_2024". We will analyze the correlation between productivity and wages per year, as well as the correlation between productivity and employment per year. The dataset includes variables such as GDP, productivity, capital, labor, year, income, country, and exchange rate.
+A World Bank hackathon report on how firm-level productivity relates to employment and wages, using the *Firm Level TFP Estimates and Factor Ratios* dataset (November 2024).
 
-## Methodology:
-We will use correlation analysis to examine the relationship between productivity growth, employment, and wages. The analysis will be performed using statistical software, and the results will be presented in graphical form.
+![Team](Team_image.jpg)
 
-## Results:
-Correlation Between Productivity and Wages per Year
-The graph below shows a positive correlation between productivity and wages per year. As productivity increases, wages also tend to increase, suggesting that higher productivity leads to higher wages.
+## Question
 
-![Mean TFP per year](https://github.com/vishalgwu/world-bank-hackathon-/blob/main/2Process_11.png)
+Does productivity growth move together with wages and employment?
 
-Correlation Between Productivity and Employment per Year
-The graph below shows a positive correlation between productivity and employment per year. As productivity increases, employment levels also tend to increase, suggesting that higher productivity leads to higher employment.
+## Method
 
+Correlation analysis over yearly figures, with variables for GDP, productivity, capital, labour, income, country and exchange rate.
 
-![](https://github.com/vishalgwu/world-bank-hackathon-/blob/main/2Process_10.png)
-![](https://github.com/vishalgwu/world-bank-hackathon-/blob/main/2Process_00.png)
+## Results
 
-## Conclusion :
-The results of our analysis suggest that productivity growth is positively correlated with both wages and employment. This finding has important implications for policymakers and businesses seeking to boost economic growth and improve living standards. By promoting productivity growth, we can help to increase wages and employment levels, leading to a more prosperous and equitable society.
+![Mean total factor productivity per year](2Process_11.png)
 
-## result :
-The results of our analysis suggest that technological advancements are positively correlated with productivity growth. This finding has important implications for policymakers and businesses seeking to boost economic growth and improve competitiveness. By promoting the adoption of new technologies and fostering innovation, we can help to increase productivity levels, leading to a more efficient and prosperous economy.
+![Productivity and employment per year](2Process_10.png)
+
+![Productivity over time](2Process_00.png)
+
+Productivity was positively correlated with both wages and employment. Correlation does not show that one causes the other.
+
+This repository holds the report and charts; the analysis code is not included.
+
+---
+
+By [Vishal Fulsundar](https://github.com/vishalgwu) · [Portfolio](https://vishalgwu.github.io/vishal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/vishalfulsundar/)
